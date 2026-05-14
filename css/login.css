@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container centrale */
+.container {
+    text-align: center;
+    padding: 60px 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* Titolo */
+.title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+/* Bottoni login */
+.links .btn {
+    display: block;
+    padding: 15px 30px;
+    margin: 15px auto;
+    width: 200px;
+    text-decoration: none;
+    border-radius: 8px;
+    border: 2px solid #8b1e3f;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.links .btn:hover {
+    background: #8b1e3f;
+}
+
+/* Link home */
+.home a {
+    color: #fff;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+.home a:hover {
+    color: #ff9f9f;
+}
+
+/* ROTELLINA TEMA */
+#theme-picker {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#theme-options {
+    display: none;
+    position: absolute;
+    bottom: 50px;
+    right: 0;
+    background: rgba(0,0,0,0.7);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#theme-options button {
+    display: block;
+    margin: 5px 0;
+    padding: 5px 10px;
+    background: none;
+    border: 1px solid #fff;
+    color: #fff;
+    cursor: pointer;
+}
+
+#theme-options button:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* LOGOUT */
+#logout-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 40px;
+    height: 40px;
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+#logout-btn:hover {
+    background: #8b1e3f;
+}
+
+/* TEMI */
+body.theme-default { background: linear-gradient(120deg, #1b1026, #3b1028); color: #fff; }
+body.theme-red-black { background: linear-gradient(120deg, #8b1e3f, #000); color: #fff; }
+body.theme-purple-red { background: linear-gradient(120deg, #6a0dad, #8b1e3f); color: #fff; }
+body.theme-white-black { background: linear-gradient(120deg, #fff, #000); color: #000; }
+body.theme-wood-white { background: linear-gradient(120deg, #a67c52, #fff); color: #000; }
+
+/* Container per temi chiari/scuri */
+body.theme-white-black .container,
+body.theme-wood-white .container {
+    background: rgba(255,250,240,0.9);
+}
+
+body.theme-default .container,
+body.theme-red-black .container,
+body.theme-purple-red .container {
+    background: rgba(0,0,0,0.7);
+}

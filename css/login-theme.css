@@ -1,0 +1,179 @@
+/* ===== BASE ===== */
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(120deg, #1b1026, #3b1028);
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+/* ===== LINEE ===== */
+.line {
+    position: absolute;
+    width: 120%;
+    height: 1px;
+    background: rgba(255,255,255,0.08);
+    transform: rotate(-8deg);
+    left: -10%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.line.first { top: 30%; }
+.line.second { top: 65%; }
+
+/* ===== CARD ===== */
+.card {
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    background: #f4f4f4;
+    width: 460px;
+    padding: 60px;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+    z-index: 10;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    inset: -15px;
+    border: 1px solid rgba(255,255,255,0.2);
+    pointer-events: none;
+}
+
+/* ===== TESTI ===== */
+.side-text {
+    position: absolute;
+    left: -120px;
+    top: 60px;
+    transform: rotate(-90deg);
+    font-size: 12px;
+    letter-spacing: 5px;
+    color: rgba(255,255,255,0.4);
+    pointer-events: none;
+}
+
+.title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 60px;
+    line-height: 1;
+    text-transform: uppercase;
+    color: #1b1026;
+}
+
+.title span { color: #8b1e3f; }
+
+.desc {
+    margin-top: 30px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.error {
+    margin-top: 20px;
+    color: #8b1e3f;
+    font-size: 14px;
+}
+
+/* ===== FORM ===== */
+.login-form {
+    margin-top: 30px;
+}
+
+.login-form label {
+    display: block;
+    margin-top: 20px;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 1px solid #8b1e3f;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+}
+
+/* ===== BOTTONE ===== */
+.btn {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 30px;
+    border: 1px solid #8b1e3f;
+    background: none;
+    color: #8b1e3f;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #8b1e3f;
+    color: white;
+}
+
+/* ===== LINK SIGNIN ===== */
+.signin-link {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #333;
+}
+
+.signin-link a {
+    color: #8b1e3f;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.signin-link a:hover {
+    text-decoration: underline;
+}
+
+/* ===== TEMI ===== */
+body.theme-default { background: linear-gradient(120deg, #1b1026, #3b1028); }
+body.theme-red-black { background: linear-gradient(120deg, #8b1e3f, #000); }
+body.theme-purple-red { background: linear-gradient(120deg, #6a0dad, #8b1e3f); }
+body.theme-white-black { background: linear-gradient(120deg, #fff, #000); }
+body.theme-wood-white { background: linear-gradient(120deg, #a67c52, #fff); }
+
+body.theme-red-black .card,
+body.theme-purple-red .card {
+    background: rgba(50,0,0,0.85);
+    color: #fff;
+}
+
+/* ===== ROTELLINA ===== */
+#theme-picker {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 100;
+}
+
+#theme-options {
+    display: none;
+    position: absolute;
+    bottom: 50px;
+    right: 0;
+    background: rgba(0,0,0,0.7);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#theme-options button {
+    display: block;
+    margin: 5px 0;
+    padding: 5px 10px;
+    background: none;
+    border: 1px solid #fff;
+    color: #fff;
+    cursor: pointer;
+}
